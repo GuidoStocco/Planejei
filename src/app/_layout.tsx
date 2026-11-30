@@ -4,6 +4,7 @@ import {QueryClient, QueryClientProvider} from '@tanstack/react-query';
 import { useEffect } from "react";
 import { useAuthStore } from "../store/useAuthStore";
 import { supabase } from "../services/supabase";
+import { SafeAreaProvider } from "react-native-safe-area-context";
 
 
 const queryClient = new QueryClient({
@@ -59,9 +60,11 @@ export default function RootLayout() {
 
 
     return (
-        <QueryClientProvider client={queryClient}>
-            <StatusBar backgroundColor="#fff" barStyle="dark-content" translucent/>
-            <Stack screenOptions={{ headerShown: false }} />
-        </QueryClientProvider>
+        <SafeAreaProvider>
+            <QueryClientProvider client={queryClient}>
+                <StatusBar backgroundColor="#fff" barStyle="dark-content" translucent/>
+                <Stack screenOptions={{ headerShown: false }} />
+            </QueryClientProvider>
+        </SafeAreaProvider>
     );
 }
