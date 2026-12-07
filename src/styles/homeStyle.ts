@@ -19,7 +19,7 @@ export const styles = StyleSheet.create({
         flexDirection: 'row',
         justifyContent: 'space-between',
         alignItems: 'center',
-        backgroundColor:'orange'
+        marginBottom: 20
     },
     boxNameExplore:{
         color: COLORS.subtext
@@ -42,9 +42,86 @@ export const styles = StyleSheet.create({
         color:COLORS.white
     },
     containerDetails:{
-        
+        backgroundColor: COLORS.primary,
+        borderRadius: 15,
+        padding: 15,
+        marginTop: 10
+    },
+    boxDetails1:{
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        marginBottom: 10,
+        marginTop: 10
+    },
+    boxDetailsNextTravel:{
+        backgroundColor: COLORS.third,
+        padding: 3,
+        borderRadius: 10,
+        paddingHorizontal: 7,
+    },
+    boxDetailsNextTravelText:{
+        color: COLORS.white,
+        fontSize: 12,
+        fontWeight: '600'
+    },
+    boxDetails2:{
+        marginBottom: 20
+    },
+    boxDetails2Text:{
+        fontSize: 25,
+        fontWeight: '600',
+        color: COLORS.white
+    },
+    boxDetails3:{
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        backgroundColor: COLORS.third,
+        padding: 10,
+        borderRadius: 15,
+        marginBottom: 15
+    },
+    boxDetails3Time:{
+        flexDirection: 'row',
+        justifyContent: 'center',
+        alignItems: 'center',
+        paddingHorizontal: 5
+    },
+    boxDetails3TimeDays:{
+        padding: 5,
+        alignItems: 'center'
+    },
+    boxDetails3TimeSeparator:{
+        width: 1,
+        height: 25,
+        backgroundColor: COLORS.white,
+        marginHorizontal: 10
+    },
+    boxDetails3TimeDaysText:{
+        fontSize: 30,
+        fontWeight: '600',
+        color: COLORS.white
+    },
+    boxDetails3TimeDaysTextSub:{
+        fontSize: 12,
+        fontWeight: '400',
+        color: COLORS.white
+    },
+    detalhesButton:{
+        backgroundColor: COLORS.white,
+        padding: 10,
+        borderRadius: 15,
+        alignItems: 'center',
+        justifyContent: 'center',
+        flexDirection: 'row',
+    },
+    detalhesButtonText:{
+        fontSize: 16,
+        fontWeight: '600',
+        color: COLORS.primary
     },
     box2:{
-        flex:2
+        flex:2,
     },
 })

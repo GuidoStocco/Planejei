@@ -2,6 +2,7 @@ import { View, Text, Pressable } from "react-native";
 import {styles} from '../../styles/homeStyle'
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
+import { COLORS } from "../../constants/COLORS";
 
 export default function HomeScreen(){
     return(
@@ -20,35 +21,36 @@ export default function HomeScreen(){
                     </View>
 
                     <View style={styles.containerDetails}>
-                        <View>
-                            <View>
-                                <Text>Próxima viagem</Text>
+                        <View style={styles.boxDetails1}>
+                            <View style={styles.boxDetailsNextTravel}>
+                                <Text style={styles.boxDetailsNextTravelText}>Próxima viagem</Text>
                             </View>
-                            <Text>OLa</Text>
+                            <Ionicons name="airplane-outline" size={25} color={COLORS.white}/>
                         </View>
 
-                        <View>
-                            <Text>Prado</Text>
-                            <Text>Bahia</Text>
+                        <View style={styles.boxDetails2}>
+                            <Text style={styles.boxDetails2Text}>Prado</Text>
+                            <Text style={styles.boxDetails2Text}>Bahia</Text>
                         </View>
 
-                        <View>
-                            <View>
-                                <View>
-                                    <Text>14</Text>
-                                    <Text>dias</Text>
+                        <View style={styles.boxDetails3}>
+                            <View style={styles.boxDetails3Time}>
+                                <View style={styles.boxDetails3TimeDays}>
+                                    <Text style={styles.boxDetails3TimeDaysText}>14</Text>
+                                    <Text style={styles.boxDetails3TimeDaysTextSub}>dias</Text>
                                 </View>
 
-                                <View/>
+                                <View style={styles.boxDetails3TimeSeparator}/>
 
-                                <View>  
-                                    <Text>08</Text>
-                                    <Text>Horas</Text>
+                                <View style={styles.boxDetails3TimeDays}>  
+                                    <Text style={styles.boxDetails3TimeDaysText}>08</Text>
+                                    <Text style={styles.boxDetails3TimeDaysTextSub}>Horas</Text>
                                 </View>
                             </View>
 
-                            <View>
-                                <Text>Detalhes</Text>
+                            <View style={styles.detalhesButton}>
+                                <Text style={styles.detalhesButtonText}>Detalhes</Text>
+                                <Ionicons name="caret-forward-outline" size={19} color={COLORS.primary}/>
                             </View>
                         </View>
                     </View>
